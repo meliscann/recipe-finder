@@ -1,4 +1,4 @@
-# 🍳 Recipe Finder (Glassmorphism Edition)
+# 🍳 Recipe Finder
 
 A beautifully designed, ultra-modern React application that helps you discover thousands of delicious recipes using **TheMealDB API**. Featuring a stunning glassmorphism UI, smooth `framer-motion` animations, and a smart "What's in the fridge?" multi-ingredient search engine.
 
@@ -48,10 +48,6 @@ Since the free tier of TheMealDB API natively supports searching by only a singl
 1. It parses your tags and requests meals containing your *first* ingredient.
 2. It simultaneously fires deep, parallel `Promise.all()` detail lookups (`lookup.php`) for every single meal returned from the initial query.
 3. It string-matches and filters all ingredients returned in the detailed payloads natively inside the browser, rendering only the meals that strictly satisfy **all other** tagged ingredients.
-
-## 🤝 Contributing
-
-Contributions, bug reports, and feature requests are always welcome! Feel free to branch off and submit a Pull Request.
 
 ---
 *Developed with React, TailwindCSS, and a passion for beautiful UI.*
